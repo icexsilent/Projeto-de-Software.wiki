@@ -1,3 +1,27 @@
+# Classes Candidatas – Cenário 1
+* Voluntario (PF/PJ, dados pessoais, status)
+* Endereco (residencial/comercial)
+* PerfilVoluntario (habilidades, interesses, disponibilidade)
+* Habilidade, Interesse (listas N:N)
+* TermoAceite (data, versão, aceito)
+* ValidacaoEmail (token, validade, status)
+* DocumentoPJ (certidões, arquivos)
+* RepresentanteLegal (nome, documento, e-mail)
+* Afiliação (status: aguardando, aprovado, bloqueado, etc.)
+* ContaAcesso (login, senha, ativo)
+* Auditoria (logs do sistema)
+
+
+
+
+### _**Como ficaria a tabela:**_
+
+<img width="704" height="405" alt="image" src="https://github.com/user-attachments/assets/869a8a92-8c1f-4754-a350-e8671a77687d" />
+
+
+
+
+
 # Classes Candidatas – Cenário 2
 * RepresentanteRS (usuário avaliador)
 * Candidato (referência ao voluntário pendente)
