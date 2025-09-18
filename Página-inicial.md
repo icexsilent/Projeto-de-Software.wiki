@@ -7,8 +7,8 @@ Uma plataforma digital que aproxima voluntários, beneficiários e ONGs, transfo
 ---
 
 ## Integrantes  
-- **Rodrigo Piloto Medeiros** – RA XXXXXXX  
-- **Vinícius Rampazi** – RA XXXXXXX  
+- **Rodrigo Piloto Medeiros** – RA 10387326 
+- **Vinícius Rampazi** – RA 10426499  
 
 ---
 
