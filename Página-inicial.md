@@ -51,4 +51,46 @@ Desenvolver uma plataforma digital que facilite o encontro entre voluntários e 
 
 - **Rodrigo**: Modelagem, estruturação do repositório, desenvolvimento do backend, integração final.  
 - **Vinícius**: Protótipo (Figma/Canva), desenvolvimento do frontend, apoio na integração, documentação complementar.  
-# # # 
+
+-----------
+## Lista de Classes Identificadas  
+
+1. **Usuário** (superclasse)  
+   - id  
+   - nome  
+   - email  
+   - senha  
+   - telefone  
+
+2. **Voluntário** (herda de Usuário)  
+   - habilidades  
+   - disponibilidade  
+
+3. **Beneficiário** (herda de Usuário)  
+   - necessidade  
+   - endereço  
+
+4. **ONG**  
+   - id  
+   - nome  
+   - cnpj  
+   - contato  
+
+5. **Campanha**  
+   - id  
+   - título  
+   - descrição  
+   - data início  
+   - data fim  
+
+6. **Evento**  
+   - id  
+   - nome  
+   - data  
+   - local  
+
+7. **Doação**  
+   - id  
+   - tipo  
+   - valor  
+   - data  
