@@ -162,7 +162,7 @@ Desenvolver uma plataforma digital que facilite o encontro entre voluntários e 
 <img width="230" height="524" alt="image" src="https://github.com/user-attachments/assets/94eb5ba8-f1e0-4657-987b-7fe3a44c63ef" />
 
 
-**Página De Inicial**
+**Página Inicial**
 
 <img width="273" height="531" alt="image" src="https://github.com/user-attachments/assets/f96a9164-5dfc-4922-bbc2-20218ee306d7" />
 
