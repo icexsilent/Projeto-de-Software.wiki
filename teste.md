@@ -156,24 +156,80 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 
 ---
 
-## **Protótipo de telas**
+# Fluxo de Telas – Rede Mais Social
 
-**Página De login**
+## 1. Tela de Login / Cadastro
+- **Elementos principais:**
+  - Logo da plataforma no topo
+  - Campo **E-mail**
+  - Campo **Senha**
+  - Seleção do perfil de usuário (Voluntário, Beneficiário ou ONG) com checkbox ou botões estilizados
+  - Botão **Entrar** (azul, destaque)
+  - Link **Criar nova conta** abaixo do botão principal
 
-<img width="230" height="524" alt="image" src="https://github.com/user-attachments/assets/94eb5ba8-f1e0-4657-987b-7fe3a44c63ef" />
+---
 
+## 2. Tela Inicial
+- **Cabeçalho:**
+  - Logo da plataforma
+  - Menu hambúrguer lateral
 
-**Página De Inicial**
+- **Atalhos principais (cards coloridos):**
+  - Campanhas
+  - Eventos
+  - Doações
 
-<img width="273" height="531" alt="image" src="https://github.com/user-attachments/assets/f96a9164-5dfc-4922-bbc2-20218ee306d7" />
+- **Conteúdo em destaque (feed rolável):**
+  - Cards com:
+    - Imagem representativa
+    - Nome da ONG
+    - Breve descrição
+    - Número de apoiadores e curtidas
+    - Botão **Apoiar** (verde)
 
+- **Navegação inferior (barra fixa):**
+  - Ícones para: Início | Eventos | Doações | Perfil
 
-**Campanhas**
+---
 
-<img width="273" height="531" alt="image" src="https://github.com/user-attachments/assets/6b8a0252-acac-4f96-835c-b64543c9e77b" />
+## 3. Tela de Campanhas
+- **Abas de navegação:**
+  - **Campanhas Ativas** | **Eventos**
 
+- **Cards de campanhas/eventos:**
+  - Imagem
+  - Nome da ONG ou Evento
+  - Breve descrição
+  - Informações adicionais: nº de apoiadores, curtidas
+  - Botão **Apoiar** (verde)
 
-**Página de Perfil**
+- **Organização:**
+  - Lista rolável permitindo visualizar múltiplas campanhas
 
-<img width="257" height="526" alt="image" src="https://github.com/user-attachments/assets/6f9844ed-3006-4ab4-8633-0605a14b799f" />
+---
+
+## 4. Tela de Perfil
+- **Cabeçalho:**
+  - Logo da plataforma
+  - Menu no topo
+
+- **Informações principais:**
+  - Foto de perfil (circular e centralizada)
+  - Nome do usuário
+  - Tipo de perfil (Voluntário, Beneficiário ou ONG)
+
+- **Contatos:**
+  - Telefone
+  - E-mail
+
+- **Organização vinculada (quando aplicável):**
+  - Nome da ONG/Instituição
+
+- **Botão Editar:**
+  - Azul, posicionado abaixo das informações principais
+
+- **Expansão futura:**
+  - Seção **Minhas campanhas / eventos apoiados**
+
+<img width="1536" height="1024" alt="Telas" src="https://github.com/user-attachments/assets/527397d2-9a7a-4c25-9498-50004f97a1e8" />
 
