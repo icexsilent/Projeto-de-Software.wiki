@@ -156,3 +156,24 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 
 ---
 
+## **Protótipo de telas**
+
+**Página De login**
+
+<img width="230" height="524" alt="image" src="https://github.com/user-attachments/assets/94eb5ba8-f1e0-4657-987b-7fe3a44c63ef" />
+
+
+**Página De Inicial**
+
+<img width="273" height="531" alt="image" src="https://github.com/user-attachments/assets/f96a9164-5dfc-4922-bbc2-20218ee306d7" />
+
+
+**Campanhas**
+
+<img width="273" height="531" alt="image" src="https://github.com/user-attachments/assets/6b8a0252-acac-4f96-835c-b64543c9e77b" />
+
+
+**Página de Perfil**
+
+<img width="257" height="526" alt="image" src="https://github.com/user-attachments/assets/6f9844ed-3006-4ab4-8633-0605a14b799f" />
+
