@@ -60,4 +60,3 @@
 
 
 
-Aonde posso colocar a imagem
