@@ -1,177 +1,234 @@
- # Rede Mais Social  
+# Rede Mais Social — Documento de Planejamento & Especificação
 
-**Descrição**  
+## 1. Resumo do projeto
+**Rede Mais Social** é uma plataforma digital que conecta voluntários, beneficiários e ONGs a fim de facilitar organização de iniciativas sociais, aumentar alcance de campanhas e promover colaboração comunitária. A solução inclui cadastro, divulgação de campanhas e eventos, recomendações automáticas de auxílio, e preocupação com segurança, escalabilidade e usabilidade.
 
-Uma plataforma digital que aproxima voluntários, beneficiários e ONGs, transformando solidariedade em ação. Nosso objetivo é facilitar a organização de iniciativas sociais, ampliar o alcance das campanhas e promover uma sociedade mais inclusiva e colaborativa.  
-
----
-
-## Integrantes  
-- **Rodrigo Piloto Medeiros** – RA 10387326 
-- **Vinícius Rampazi De Oliveira** – RA 10426499  
+**Integrantes**
+- Rodrigo Piloto Medeiros – RA 10387326  
+- Vinícius Rampazi De Oliveira – RA 10426499
 
 ---
 
-## Planejamento do Desenvolvimento  
+## 2. Objetivos
+### Geral
+Desenvolver uma plataforma digital que facilite o encontro entre voluntários e beneficiários.
 
-**Objetivo Geral**  
-Desenvolver uma plataforma digital que facilite o encontro entre voluntários e beneficiários.  
-
-**Objetivos Específicos**  
-- Criar um sistema de cadastro de voluntários, beneficiários e ONGs.  
-- Permitir a divulgação de campanhas e eventos sociais.  
-- Implementar recomendações automáticas de auxílio.  
-- Garantir segurança, escalabilidade e usabilidade.  
-
-**Ferramentas**  
-- GitHub (repositório + wiki)  
-- Figma/Canva (protótipos)  
-- Trello (tarefas)  
-- Node.js + React + MySQL  
+### Específicos
+- Sistema de cadastro para Voluntários, Beneficiários e ONGs.
+- Divulgação de campanhas e eventos sociais.
+- Recomendações automáticas de auxílio.
+- Garantir segurança, escalabilidade e usabilidade.
 
 ---
 
-## Estrutura de Trabalho e Entregas  
-
-| Semana | Atividade | Responsável |
-|--------|-----------|-------------|
-| 1 | Definição do tema | Rodrigo |
-| 2 | Protótipo das telas | Vinícius |
-| 3 a 5 | Modelagem (Casos de Uso, AULS, BPMN, MER) | Ambos |
-| 4 | Estrutura GitHub (repo + wiki) | Rodrigo |
-| 5 | Backend (API + Banco) | Rodrigo |
-| 6 | Frontend (telas básicas) | Vinícius |
-| 7 | Integração Backend e Frontend | Ambos |
-| 8 | Testes ajustados | Ambos |
-| 9 | Entrega final + Apresentação | Ambos |
+## 3. Ferramentas / Tech stack
+- **GitHub** (repositório + wiki)
+- **Figma/Canva** (protótipos)
+- **Trello** (gestão de tarefas)
+- **Node.js** (backend)
+- **React** (frontend)
+- **MySQL** (banco de dados)
 
 ---
 
-## Divisão de Tarefas  
+## 4. Estrutura de Trabalho e Entregas
+| Semana | Atividade                          | Responsável |
+|--------|-------------------------------------|-------------|
+| 1      | Definição do tema                  | Rodrigo     |
+| 2      | Protótipo das telas                | Vinícius    |
+| 3 a 5  | Modelagem (Casos de Uso, AULS, BPMN, MER) | Ambos |
+| 4      | Estrutura GitHub (repo + wiki)     | Rodrigo     |
+| 5      | Backend (API + Banco)              | Rodrigo     |
+| 6      | Frontend (telas básicas)           | Vinícius    |
+| 7      | Integração Backend e Frontend      | Ambos       |
+| 8      | Testes ajustados                   | Ambos       |
+| 9      | Entrega final + Apresentação       | Ambos       |
 
+---
+
+## 5. Divisão de Tarefas
 - **Rodrigo**: Modelagem, estruturação do repositório, desenvolvimento do backend, integração final.  
 - **Vinícius**: Protótipo (Figma/Canva), desenvolvimento do frontend, apoio na integração, documentação complementar.  
 
------------
-## Lista de Classes Identificadas  
+---
 
-1. **Usuário** (superclasse)  
-   - id  
-   - nome  
-   - email  
-   - senha  
-   - telefone  
+## 6. Lista de Classes Identificadas
+### Usuário (superclasse)
+- id
+- nome
+- email
+- senha
+- telefone
 
-2. **Voluntário** (herda de Usuário)  
-   - habilidades  
-   - disponibilidade  
+### Voluntário (herda de Usuário)
+- habilidades
+- disponibilidade
 
-3. **Beneficiário** (herda de Usuário)  
-   - necessidade  
-   - endereço  
+### Beneficiário (herda de Usuário)
+- necessidade
+- endereço
 
-4. **ONG**  
-   - id  
-   - nome  
-   - cnpj  
-   - contato  
+### ONG
+- id
+- nome
+- cnpj
+- contato
 
-5. **Campanha**  
-   - id  
-   - título  
-   - descrição  
-   - data início  
-   - data fim  
+### Campanha
+- id
+- título
+- descrição
+- data início
+- data fim
 
-6. **Evento**  
-   - id  
-   - nome  
-   - data  
-   - local  
+### Evento
+- id
+- nome
+- data
+- local
 
-7. **Doação**  
-   - id  
-   - tipo  
-   - valor  
-   - data  
+### Doação
+- id
+- tipo
+- valor
+- data
+
+---
+
+## 7. Fluxo de Telas – Rede Mais Social
+### 1. Login / Cadastro
+- Logo da plataforma no topo  
+- Campos de entrada: E-mail e Senha  
+- Seleção do perfil de usuário: Voluntário, Beneficiário ou ONG  
+- Botão **Entrar** em destaque  
+- Link "Criar nova conta"
+
+### 2. Tela Inicial
+- Cabeçalho: Logo + menu hambúrguer  
+- Atalhos principais: Campanhas, Eventos, Doações, Perfil  
+- Cards com imagem, ONG, breve descrição, apoiadores e botão **Apoiar**  
+- Navegação inferior com ícones
+
+### 3. Campanhas
+- Abas: **Campanhas Ativas | Eventos**  
+- Lista rolável de cards com imagem, nome, descrição, apoiadores  
+- Botão **Apoiar** em destaque
+
+### 4. Perfil
+- Foto circular  
+- Nome + tipo de perfil  
+- Contatos  
+- Organização vinculada (quando aplicável)  
+- Botão **Editar**  
+- Seção “Minhas campanhas / eventos apoiados” (expansão futura)
+
+---
+
+## 8. Regras de Negócio
+- **RN1**: Contas só criadas após validação do e-mail e aprovação da afiliação.  
+- **RN2**: Link de validação válido por 24h.  
+- **RN3**: Voluntários pessoas físicas não podem ter antecedentes criminais.  
+- **RN4**: Voluntários **pessoas jurídicas** devem entregar certidões negativas de probidade administrativa e de ineligibilidade.  
+- **RN5**: ONGs também devem entregar certidões negativas de probidade administrativa e de ineligibilidade.  
+
+---
+
+## 9. Casos de Uso (com Pessoa Jurídica)
+### UC002 – Solicita Afiliação (Voluntário)
+Fluxo principal: cadastro, preenchimento de formulários, aceite de termos, validação de e-mail.
+
+**Fluxo alternativo — Pessoa Jurídica (CNPJ):**
+1. Sistema exibe campo para anexar certidões negativas.  
+2. Sistema exibe formulário para dados do **Representante Legal** (nome, e-mail, identificação).  
+3. Candidato anexa documentos e preenche os dados.  
+4. Sistema valida e armazena.  
+5. Fluxo retorna ao passo principal da afiliação.
+
+---
+
+### UC003 – Aprova Afiliação (Rede Mais Social)
+Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login e envia e-mail com resultado.
+
+**Pessoa Jurídica / ONG:**
+1. Representante da R+S verifica certidões enviadas.  
+2. Se válidas → candidato aprovado, recomendações geradas.  
+3. Se inválidas → candidato rejeitado, motivo armazenado e enviado por e-mail.  
+
+---
 
 # Fluxo de Telas – Rede Mais Social
 
-## 1. Login / Cadastro
-**Elementos principais:**
-- Logo da plataforma no topo  
-- Campos de entrada: **E-mail** e **Senha** com ícones representativos  
-- Seleção do perfil de usuário: **Voluntário, Beneficiário ou ONG** (checkbox ou botões estilizados)  
-- Botão **Entrar** em destaque (cor azul)  
-- Link **Criar nova conta** abaixo do botão principal  
+## 1. Tela de Login / Cadastro
+- **Elementos principais:**
+  - Logo da plataforma no topo
+  - Campo **E-mail**
+  - Campo **Senha**
+  - Seleção do perfil de usuário (Voluntário, Beneficiário ou ONG) com checkbox ou botões estilizados
+  - Botão **Entrar** (azul, destaque)
+  - Link **Criar nova conta** abaixo do botão principal
 
 ---
 
 ## 2. Tela Inicial
-**Cabeçalho:** Logo e menu hambúrguer no topo  
+- **Cabeçalho:**
+  - Logo da plataforma
+  - Menu hambúrguer lateral
 
-**Atalhos principais (em cards coloridos):**
-- Campanhas  
-- Eventos  
-- Doações  
-- Perfil  
+- **Atalhos principais (cards coloridos):**
+  - Campanhas
+  - Eventos
+  - Doações
 
-**Conteúdo em destaque:**  
-- Cards com imagem, nome da ONG, breve descrição, quantidade de apoiadores e botão Apoiar  
+- **Conteúdo em destaque (feed rolável):**
+  - Cards com:
+    - Imagem representativa
+    - Nome da ONG
+    - Breve descrição
+    - Número de apoiadores e curtidas
+    - Botão **Apoiar** (verde)
 
-**Navegação inferior (barra fixa):**  
-- Ícones para acesso rápido às principais seções  
-
----
-
-## 3. Campanhas
-**Abas de navegação:**  
-- Campanhas Ativas | Eventos  
-
-**Cards de campanhas/eventos:**  
-- Imagem representativa  
-- Nome da ONG ou Evento  
-- Breve descrição  
-- Informações adicionais: número de apoiadores, curtidas  
-- Botão **Apoiar** em destaque (verde)  
-
-**Organização:**  
-- Lista rolável, permitindo visualizar várias campanhas  
+- **Navegação inferior (barra fixa):**
+  - Ícones para: Início | Eventos | Doações | Perfil
 
 ---
 
-## 4. Perfil
-**Cabeçalho:** Logo e menu no topo  
+## 3. Tela de Campanhas
+- **Abas de navegação:**
+  - **Campanhas Ativas** | **Eventos**
 
-**Foto de perfil:** Circular e centralizada  
+- **Cards de campanhas/eventos:**
+  - Imagem
+  - Nome da ONG ou Evento
+  - Breve descrição
+  - Informações adicionais: nº de apoiadores, curtidas
+  - Botão **Apoiar** (verde)
 
-**Informações do usuário:**  
-- Nome e tipo de perfil (Voluntário, Beneficiário ou ONG)  
-- Contatos (telefone, e-mail)  
-- Organização vinculada (quando aplicável)  
+- **Organização:**
+  - Lista rolável permitindo visualizar múltiplas campanhas
 
-**Botão Editar:** azul, fixado abaixo das informações principais  
+---
 
-**Possível expansão:**  
-- Incluir seção *Minhas campanhas / eventos apoiados*  
+## 4. Tela de Perfil
+- **Cabeçalho:**
+  - Logo da plataforma
+  - Menu no topo
 
-## **Protótipo de telas**
+- **Informações principais:**
+  - Foto de perfil (circular e centralizada)
+  - Nome do usuário
+  - Tipo de perfil (Voluntário, Beneficiário ou ONG)
 
-**Página De login**
+- **Contatos:**
+  - Telefone
+  - E-mail
 
-<img width="230" height="524" alt="image" src="https://github.com/user-attachments/assets/94eb5ba8-f1e0-4657-987b-7fe3a44c63ef" />
+- **Organização vinculada (quando aplicável):**
+  - Nome da ONG/Instituição
 
+- **Botão Editar:**
+  - Azul, posicionado abaixo das informações principais
 
-**Página Inicial**
+- **Expansão futura:**
+  - Seção **Minhas campanhas / eventos apoiados**
 
-<img width="273" height="531" alt="image" src="https://github.com/user-attachments/assets/f96a9164-5dfc-4922-bbc2-20218ee306d7" />
-
-
-**Campanhas**
-
-<img width="273" height="531" alt="image" src="https://github.com/user-attachments/assets/6b8a0252-acac-4f96-835c-b64543c9e77b" />
-
-
-**Página de Perfil**
-
-<img width="257" height="526" alt="image" src="https://github.com/user-attachments/assets/6f9844ed-3006-4ab4-8633-0605a14b799f" />
+<img width="1011" height="546" alt="image" src="https://github.com/user-attachments/assets/4ca458e5-e37d-4920-b578-655662767eec" />
