@@ -231,5 +231,4 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 - **Expansão futura:**
   - Seção **Minhas campanhas / eventos apoiados**
 
-<img width="1536" height="1024" alt="Telas" src="https://github.com/user-attachments/assets/527397d2-9a7a-4c25-9498-50004f97a1e8" />
-
+<img width="1011" height="546" alt="image" src="https://github.com/user-attachments/assets/4ca458e5-e37d-4920-b578-655662767eec" />
