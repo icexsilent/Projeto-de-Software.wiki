@@ -155,6 +155,4 @@ Desenvolver uma plataforma digital que facilite o encontro entre voluntários e 
 **Possível expansão:**  
 - Incluir seção *Minhas campanhas / eventos apoiados*  
 
-
-
-Aonde posso colocar a imagem
+![WhatsApp Image 2025-09-18 at 21 23 28](https://github.com/user-attachments/assets/200b4077-c92e-422a-90b6-fda46e0ccb1b)
