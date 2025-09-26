@@ -232,3 +232,12 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
   - Seção **Minhas campanhas / eventos apoiados**
 
 <img width="1011" height="546" alt="image" src="https://github.com/user-attachments/assets/4ca458e5-e37d-4920-b578-655662767eec" />
+
+-----------------------------------------------------
+Diagrama De Classe 
+
+![WhatsApp Image 2025-09-26 at 15 36 59](https://github.com/user-attachments/assets/1ab8e259-aaed-4831-a4b9-84ceac9853f0)
+
+
+![WhatsApp Image 2025-09-26 at 15 36 59-2](https://github.com/user-attachments/assets/cb5b54fe-9870-435d-b321-28d9a5c2491c)
+
