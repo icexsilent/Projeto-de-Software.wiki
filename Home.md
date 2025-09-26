@@ -242,3 +242,8 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 
 ![WhatsApp Image 2025-09-26 at 15 36 59-2](https://github.com/user-attachments/assets/cb5b54fe-9870-435d-b321-28d9a5c2491c)
 
+------------------------------------------------------
+
+<img width="783" height="691" alt="image" src="https://github.com/user-attachments/assets/49b9fd9f-e874-47cd-8fa9-2529da050a48" />
+
+
