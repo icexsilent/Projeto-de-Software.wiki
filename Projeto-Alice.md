@@ -88,7 +88,7 @@ Usamos o bloco **`Do together`** em momentos chave da animação:
 
 ---
 
-# 🎥 Vídeo de Apresentação e Demonstração
+# Vídeo de Apresentação e Demonstração
 
 Assista abaixo ao nosso vídeo que demonstra a animação finalizada e explica detalhadamente a aplicação dos conceitos de Programação Orientada a Objetos (POO).
 
