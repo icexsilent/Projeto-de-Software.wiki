@@ -25,8 +25,6 @@ Desenvolver uma plataforma digital que facilite o encontro entre voluntários e 
 - **GitHub** (repositório + wiki)
 - **Figma/Canva** (protótipos)
 - **Trello** (gestão de tarefas)
-- **Node.js** (backend)
-- **React** (frontend)
 - **MySQL** (banco de dados)
 
 ---
