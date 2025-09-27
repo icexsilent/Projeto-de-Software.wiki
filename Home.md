@@ -38,11 +38,8 @@ Desenvolver uma plataforma digital que facilite o encontro entre voluntários e 
 | 2      | Protótipo das telas                | Vinícius    |
 | 3 a 5  | Modelagem (Casos de Uso, AULS, BPMN, MER) | Ambos |
 | 4      | Estrutura GitHub (repo + wiki)     | Rodrigo     |
-| 5      | Backend (API + Banco)              | Rodrigo     |
-| 6      | Frontend (telas básicas)           | Vinícius    |
-| 7      | Integração Backend e Frontend      | Ambos       |
-| 8      | Testes ajustados                   | Ambos       |
-| 9      | Entrega final + Apresentação       | Ambos       |
+| 5      | Frontend (telas básicas)           | Vinícius    |
+| 6    | Entrega final + Apresentação       | Ambos       |
 
 ---
 
