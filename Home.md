@@ -230,6 +230,7 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 
 - **Expansão futura:**
   - Seção **Minhas campanhas / eventos apoiados**
+------------------
 
 <img width="1011" height="546" alt="image" src="https://github.com/user-attachments/assets/4ca458e5-e37d-4920-b578-655662767eec" />
 
