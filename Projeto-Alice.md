@@ -26,7 +26,7 @@ Nossa animação explora como a cooperação entre diferentes "mundos" (o animal
 
 ---
 
-# 💻 Planejamento de Implementação e POO no Alice
+#  Planejamento de Implementação e POO no Alice
 
 A implementação da nossa animação no Alice foi rigorosamente estruturada para aplicar os seis pilares da Programação Orientada a Objetos (POO).
 
