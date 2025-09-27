@@ -1,4 +1,4 @@
-# 🌍 Projeto ODS 13: Ação Contra a Mudança Global do Clima
+# Projeto ODS 13: Ação Contra a Mudança Global do Clima
 
 **ODS Focado:** Objetivo 13 - Ação Contra a Mudança Global do Clima
 
