@@ -6,7 +6,7 @@
 
 ---
 
-## 📄 Documentação do Projeto
+##  Documentação do Projeto
 
 Nesta Wiki, você encontrará todo o material de planejamento e execução da nossa animação no software Alice, conforme as diretrizes do projeto.
 
@@ -18,7 +18,7 @@ Nesta Wiki, você encontrará todo o material de planejamento e execução da no
 
 ---
 
-## 🎥 Animação em Destaque
+##  Animação em Destaque
 
 Nossa animação explora como a cooperação entre diferentes "mundos" (o animal, o humano, o divino e o futuro) é essencial para combater o aquecimento global.
 
