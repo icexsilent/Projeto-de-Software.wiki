@@ -257,3 +257,14 @@ O foco aqui é o **gerenciamento e seleção de candidatos**.
 
 
 
+
+
+
+O diagrama consolidado integra os dois cenários anteriores, mostrando a visão global do sistema.  
+Nele, **Voluntário** e **ONG** herdam de **Usuário**, unificando atributos comuns (como nome, e-mail e telefone).  
+O **Voluntário** possui perfil, habilidades e candidaturas; a **ONG** cria campanhas e vagas com seus respectivos requisitos.  
+Cada **Vaga** mantém uma **ListaCandidatos** para triagem, apoiada por **Critérios de Triagem**, **Histórico de Candidaturas** e avaliações pós-campanha (**AvaliaçãoVoluntário** e **AvaliaçãoCampanha**).  
+Esse modelo sintetiza **todo o domínio da Rede Mais Social**, incluindo **busca, candidatura, triagem e avaliação**, cobrindo ambos os casos de uso solicitados pela professora.
+
+
+
