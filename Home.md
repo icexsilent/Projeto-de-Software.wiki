@@ -255,10 +255,7 @@ O foco aqui é o **gerenciamento e seleção de candidatos**.
 ------------------------------------------------------
  ##  Cenário Consolidado – Integração ONG e Voluntário
 
-
-
-
-
+<img width="659" height="827" alt="image" src="https://github.com/user-attachments/assets/f12384d8-cf19-41df-ae96-258417b4c616" />
 
 O diagrama consolidado integra os dois cenários anteriores, mostrando a visão global do sistema.  
 Nele, **Voluntário** e **ONG** herdam de **Usuário**, unificando atributos comuns (como nome, e-mail e telefone).  
