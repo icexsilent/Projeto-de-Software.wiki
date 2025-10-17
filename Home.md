@@ -234,6 +234,11 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
  
 <img width="1472" height="814" alt="image" src="https://github.com/user-attachments/assets/5d982a82-2395-4404-971f-5c51e2afbda0" />
 
+O diagrama representa o ponto de vista do **Voluntário**, que busca campanhas e se candidata a vagas.  
+Cada **Voluntário** possui um **PerfilVoluntario** com suas **Habilidades**, e utiliza um **FiltroBusca** para encontrar campanhas disponíveis.  
+Ao encontrar uma **Vaga**, o voluntário cria uma **Candidatura**, que fica registrada junto a possíveis **Requisitos de Habilidade** da vaga.  
+Esse cenário cobre o fluxo de **pesquisa, candidatura e registro individual de cada voluntário**.
+
 ------------------------------------------------------
 
 <img width="1087" height="1211" alt="image" src="https://github.com/user-attachments/assets/8198efa3-db82-4396-9c7e-82f782e6820d" />
