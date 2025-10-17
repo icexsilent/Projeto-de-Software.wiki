@@ -231,15 +231,15 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 
 -----------------------------------------------------
 ### 5. Diagrama De Classe 
-
-![WhatsApp Image 2025-09-26 at 15 36 59](https://github.com/user-attachments/assets/1ab8e259-aaed-4831-a4b9-84ceac9853f0)
-
-------------------------------------------------------
-
-![WhatsApp Image 2025-09-26 at 15 36 59-2](https://github.com/user-attachments/assets/cb5b54fe-9870-435d-b321-28d9a5c2491c)
+ 
+<img width="1472" height="814" alt="image" src="https://github.com/user-attachments/assets/5d982a82-2395-4404-971f-5c51e2afbda0" />
 
 ------------------------------------------------------
 
-<img width="783" height="691" alt="image" src="https://github.com/user-attachments/assets/49b9fd9f-e874-47cd-8fa9-2529da050a48" />
+<img width="1087" height="1211" alt="image" src="https://github.com/user-attachments/assets/8198efa3-db82-4396-9c7e-82f782e6820d" />
+
+------------------------------------------------------
+
+
 
 
