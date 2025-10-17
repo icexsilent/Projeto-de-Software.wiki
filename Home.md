@@ -253,7 +253,7 @@ Após as ações, a ONG também pode registrar uma **AvaliaçãoVoluntario** sob
 O foco aqui é o **gerenciamento e seleção de candidatos**.
 
 ------------------------------------------------------
-
+ ##  Cenário Consolidado – Integração ONG e Voluntário
 
 
 
