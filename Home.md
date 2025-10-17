@@ -231,6 +231,8 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 
 -----------------------------------------------------
 ### 5. Diagrama De Classe 
+
+Cenário A – Voluntário (Buscar oportunidades e se candidatar)
  
 <img width="1472" height="814" alt="image" src="https://github.com/user-attachments/assets/5d982a82-2395-4404-971f-5c51e2afbda0" />
 
@@ -240,8 +242,15 @@ Ao encontrar uma **Vaga**, o voluntário cria uma **Candidatura**, que fica regi
 Esse cenário cobre o fluxo de **pesquisa, candidatura e registro individual de cada voluntário**.
 
 ------------------------------------------------------
+##  Cenário B – ONG (Publicar campanhas e gerenciar candidaturas)
 
 <img width="1087" height="1211" alt="image" src="https://github.com/user-attachments/assets/8198efa3-db82-4396-9c7e-82f782e6820d" />
+
+Esse diagrama mostra o ponto de vista da **ONG**, responsável por publicar **Campanhas** e suas **Vagas**.  
+Cada vaga mantém uma **ListaCandidatos**, composta por várias **Candidaturas** recebidas de voluntários.  
+A ONG utiliza **Critérios de Triagem** para classificar as candidaturas e consulta o **HistoricoCandidatura** para acompanhar o progresso de cada voluntário no processo.  
+Após as ações, a ONG também pode registrar uma **AvaliaçãoVoluntario** sobre o desempenho dos participantes.  
+O foco aqui é o **gerenciamento e seleção de candidatos**.
 
 ------------------------------------------------------
 
