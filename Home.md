@@ -263,5 +263,21 @@ O **Voluntário** possui perfil, habilidades e candidaturas; a **ONG** cria camp
 Cada **Vaga** mantém uma **ListaCandidatos** para triagem, apoiada por **Critérios de Triagem**, **Histórico de Candidaturas** e avaliações pós-campanha (**AvaliaçãoVoluntário** e **AvaliaçãoCampanha**).  
 Esse modelo sintetiza **todo o domínio da Rede Mais Social**, incluindo **busca, candidatura, triagem e avaliação**, cobrindo ambos os casos de uso solicitados pela professora.
 
+-----------------------------------------------------
 
+ ##  Cadastro e Candidatura
+
+<img width="1257" height="1294" alt="teste" src="https://github.com/user-attachments/assets/f4d36daa-f7cc-4744-8637-a5921147eff6" />
+
+O diagrama de sequência ilustra o fluxo detalhado de interações para dois processos críticos da plataforma: o Cadastro de um novo Candidato e a sua Candidatura a uma Campanha. Ele detalha a comunicação entre os cinco componentes principais: o Candidato (ator), a GuiCandidato (interface), o CtrlCandidato (controlador), a EntCandidato (entidade de dados) e o EmailSvc (serviço de e-mail).
+
+**O fluxo é dividido em quatro fases principais:**
+
+ * **Cadastro de Candidato:** O processo inicia quando o Candidato insere seu e-mail e senha. O sistema verifica se o e-mail já existe (buscarExistente). Caso negativo, a interface exibe o formulário de cadastro, permitindo ao candidato enviar seus documentos (enviarDocs), que são validados e armazenados.
+
+ * **Cadastro Completo:** O candidato preenche o restante dos seus dados (nome, telefone, habilidades, etc.). Esses dados são validados e armazenados.
+
+ * **Aceite e Confirmação:** O candidato aceita os termos (aceitarTermos). O sistema então atualiza o status do usuário para "ativo" (updateStatus(ativo)) e dispara um e-mail de boas-vindas através do EmailSvc. O candidato recebe a mensagem de "Cadastro finalizado com sucesso".
+
+ * **Candidatura:** Já logado, o candidato seleciona uma campanha (selecionarCampanha). O sistema busca os dados da vaga, armazena o interesse do usuário (armazenarCandidatura) e, por fim, um e-mail de confirmação da candidatura é enviado ao usuário, que vê na tela a mensagem "Candidatura enviada".
 
