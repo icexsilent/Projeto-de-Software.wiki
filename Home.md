@@ -230,7 +230,7 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
 ------------------
 
 
-<img width="1200" height="1024" alt="ChatGPT Image 14 de nov  de 2025, 20_38_57" src="https://github.com/user-attachments/assets/d0fec969-8b6e-4c11-8da7-cc6ee782ce71" />
+<img width="1200" height="800" alt="ChatGPT Image 14 de nov  de 2025, 20_38_57" src="https://github.com/user-attachments/assets/d0fec969-8b6e-4c11-8da7-cc6ee782ce71" />
 
 
 -----------------------------------------------------
