@@ -229,7 +229,8 @@ Fluxo principal: representante analisa candidato, aprova ou rejeita, gera login 
   - Seção **Minhas campanhas / eventos apoiados**
 ------------------
 
-<img width="1011" height="546" alt="image" src="https://github.com/user-attachments/assets/4ca458e5-e37d-4920-b578-655662767eec" />
+
+<img width="1536" height="1024" alt="ChatGPT Image 14 de nov  de 2025, 20_33_39" src="https://github.com/user-attachments/assets/25ecf760-3a21-4fa2-b46c-638918597001" />
 
 -----------------------------------------------------
 ### 5. Diagrama De Classe 
