@@ -259,7 +259,7 @@ O foco aqui é o **gerenciamento e seleção de candidatos**.
 ------------------------------------------------------
  ##  Cenário Consolidado – Integração ONG e Voluntário
 
-<img width="3064" height="831" alt="jLTFSzl63xthKs3oEyJvjNR_pFIYgJsXAJbHQaiUA_MXDtW9IKZ8NGMxLAT9-zrBxQmfGI5bvr0U90l0Sl4U7h3hrpwWXBeg1u53IN171S4DieUvCumbdCA8SIbO8JIUl4JloSD9xgfrIS5z3-G3bmxMuXRalHDyDHZuZspNA5Y1sIwuHFDnAQwsHUvA9_2_gwkhd_Fygp0d1KaA-IK-Uo5-XONxa-qIWjI (1)" src="https://github.com/user-attachments/assets/7d990aab-bd37-4cad-b7fe-fc63008729fd" />
+<img width="2064" height="831" alt="jLTFSzl63xthKs3oEyJvjNR_pFIYgJsXAJbHQaiUA_MXDtW9IKZ8NGMxLAT9-zrBxQmfGI5bvr0U90l0Sl4U7h3hrpwWXBeg1u53IN171S4DieUvCumbdCA8SIbO8JIUl4JloSD9xgfrIS5z3-G3bmxMuXRalHDyDHZuZspNA5Y1sIwuHFDnAQwsHUvA9_2_gwkhd_Fygp0d1KaA-IK-Uo5-XONxa-qIWjI (1)" src="https://github.com/user-attachments/assets/7d990aab-bd37-4cad-b7fe-fc63008729fd" />
 
 O diagrama consolidado integra os dois cenários anteriores, mostrando a visão global do sistema.  
 Nele, **Voluntário** e **ONG** herdam de **Usuário**, unificando atributos comuns (como nome, e-mail e telefone).  
