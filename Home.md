@@ -1,7 +1,9 @@
 # Rede Mais Social — Documento de Planejamento & Especificação
 
 ## 1. Resumo do projeto
-**Rede Mais Social** é uma plataforma digital que conecta voluntários, beneficiários e ONGs a fim de facilitar organização de iniciativas sociais, aumentar alcance de campanhas e promover colaboração comunitária. A solução inclui cadastro, divulgação de campanhas e eventos, recomendações automáticas de auxílio, e preocupação com segurança, escalabilidade e usabilidade.
+
+A Rede Mais Social é uma plataforma digital voltada a conectar voluntários, beneficiários e organizações do terceiro setor, facilitando a organização de iniciativas sociais, ampliando o alcance de campanhas e fortalecendo a colaboração comunitária.
+A solução contempla cadastro de usuários e instituições, divulgação e gestão de campanhas e eventos, recomendações automáticas de oportunidades de auxílio, além de uma arquitetura pensada para segurança, escalabilidade e boa experiência de uso.
 
 **Integrantes**
 - Rodrigo Piloto Medeiros – RA 10387326  
